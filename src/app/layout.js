@@ -6,6 +6,21 @@ export const metadata = {
   description: 'Even when motivation is off, the system stays on. Islamic, discipline-first Life Operating System.',
   manifest: '/manifest.json',
   themeColor: '#0a0e1a',
+  openGraph: {
+    title: 'AlwaysOn — Life Operating System',
+    description: "Life operating system: consistency dashboard, daily non-negotiables, a 25/5 Pomodoro focus timer, and a prayer hub with Hijri date, prayer times, and daily du'a.",
+    url: 'https://alwayson-pi.vercel.app',
+    siteName: 'AlwaysOn',
+    images: [
+      {
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'AlwaysOn — Life Operating System',
+      },
+    ],
+    type: 'website',
+  },
   viewport: 'width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no',
 };
 
